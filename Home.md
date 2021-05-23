@@ -7,4 +7,4 @@ In the modern analytics software stack, object store is the standard and we have
 This is a complicated domain with multiple technology stacks. Our success depends on how well we simplify these steps in each one of these steps. I plan to share my thoughts and ideas on many of these technologies and document best practices that have survived test of time. 
 
 Analytics Data store 
-Snowflake ![](https://github.com/Joshiwdeepak/snowflake)
+[Snowflake](https://github.com/Joshiwdeepak/snowflake)
