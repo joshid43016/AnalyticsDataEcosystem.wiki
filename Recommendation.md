@@ -3,7 +3,7 @@
 While we cannot do a proper decision tree, we can create a recommendation engine based on workload characteristics. The decisioning process will have 
 
 1. Whether the processing is infrequent and doesn't have stringent SLAs 
-   Serverless platform are better for infrequent workload which doesn't have response time SLAs. Eg: AWS Athena / Snowflake 
+   From cost perspective, serverless platforms are better for infrequent workload which doesn't have response time SLAs. Eg: AWS Athena/RedShift spectrum / Snowflake. Both AWS Athena, AWS Redshift and Google BigQuery charges are based on data scanned while Snowflake is based on compute credits for duration when cluster is us 
 
 2. Managed platform where we have fewer knobs for indexes 
    Fully managed platforms like AWS Athena and Snowflake are perfect cases 
