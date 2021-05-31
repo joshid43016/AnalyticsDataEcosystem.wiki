@@ -18,9 +18,9 @@ Analytics Data store has couple of options. Object data store is a necessary com
 
 Process/Analyze step involve steps in data integration (cleanse, standardize - layout and values, conform/harmonize, metric derivation)  
 
-Various Analytics use cases are as follows
-
+Various Analytics use cases are as follows:- 
 |Category |  Capability  | Area|
+| --- | ----------- |-----|
 |Data Exploration | Data discovery, profiling, modelling  | Operational Intelligence |
 |Data Analysis | Reporting, Dashboards w/ KPI, OLAP   | Tactical / Operational Intelligence (Embedded Analytics)   |
 |Visual Data Analysis | Visual discovery, Search, Content Analytics, NLP, Predictive Analytics | Strategic Decision making |
