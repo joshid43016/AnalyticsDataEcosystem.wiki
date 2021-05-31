@@ -1,0 +1,1 @@
+These are my thoughts and would love to collaborate. 
