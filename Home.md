@@ -36,8 +36,8 @@ In the Consume step, we look at Business Intelligence tools
 # Architectural principles for good analytics ecosystem 
 
 To be successful, following are ever test principles. Based on my experience, I have seen these being successful in many occasions 
-* Reduce data movement
-Each data hop introduces a point of failure which could cause defects. Every process could break and less number of process between data & insight is better than more steps.  
+* Reduce data redundancy and movement
+Data silos are harder to manage and discourage collaboration. Strongly recommend data sharing and reducing data movements where no value is added. Each data hop introduces a point of failure which could cause defects. Every process could break and less number of process between data & insight is better than more steps.  
 
 * Simplicity 
 
