@@ -31,3 +31,27 @@ Various Analytics use cases are as follows:-
  
 
 In the Consume step, we look at Business Intelligence tools  
+
+
+# Architectural principles for good analytics ecosystem 
+
+To be successful, following are ever test principles. Based on my experience, I have seen these being successful in many occasions 
+* Reduce data movement
+Each data hop introduces a point of failure which could cause defects. Every process could break and less number of process between data & insight is better than more steps.  
+
+* Simplicity 
+
+
+* Loose coupling 
+A decoupled architecture is easier to manage than a monolithic application which is difficult to manage. A micro services based architecture where different components serve based on input will be sustainable in long run. 
+
+ 
+ 
+
+
+
+
+There are plethora of tools in the market place and each have different strengths. Best of breed or best of suite is a common debated strategy. 
+
+
+
