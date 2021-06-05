@@ -6,7 +6,7 @@ In the modern analytics software stack, object store is the standard and we have
 
 This is a complicated domain with multiple technology stacks. Our success depends on how well we simplify these steps in each one of these steps. I plan to share my thoughts and ideas on many of these technologies and document best practices that have survived test of time. 
 
-Data Collection or acquisition covers following topics 
+Data Collection or acquisition covers following topics. It is of immense importance as bad practices could lead to wrong insight  
 - [ ] Will source systems push the data or do we have to pull it 
 - [ ]How long do we have to retain this data in staging 
 - [ ]Who will need access to this data 
