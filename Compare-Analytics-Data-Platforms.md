@@ -5,6 +5,7 @@ Integration with object data is key component and NO longer a differentiator. Al
 NI - No information 
 
 |Description |Teradata | AWS | Snowflake | Databricks |
+| --- | ----------- |-----| ---| ---| 
 | | Vantage  | RedShift  | Snowflake | Delta |
 |Cost | Predictable & tunable | Predictable & tunable| Variable & less tunable |  Variable & less tunable |
 |Query Response time Performance | Indexes | Indexes | Increase cluster size |  Increase cluster size |
