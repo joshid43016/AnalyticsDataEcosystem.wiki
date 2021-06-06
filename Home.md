@@ -54,7 +54,8 @@ Use the right tool for the job. Consider the following in the selection process 
 * Loose coupling 
 Ability to change each component in the architecture independently helps as technology changes. A decoupled architecture is easier to manage than a monolithic application which is difficult to manage. A micro services based architecture where different components serve based on input will be sustainable in long run. 
 
- 
+* Leverage managed services and serverless services 
+Cloud is the foundation for the next generation of analytics which enables managed services. In the managed environment, vendor to support and secure the environment 
 
 There are plethora of tools in the market place and each have different strengths. Best of breed or best of suite is a common debated strategy. 
 
