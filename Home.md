@@ -45,16 +45,16 @@ To be successful, following are ever test principles. Based on my experience, I 
 Data silos are harder to manage and discourage collaboration. Strongly recommend data sharing and reducing data movements where no value is added. Each data hop introduces a point of failure which could cause defects. Every process could break and less number of process between data & insight is better than more steps.  
 
 * Simplicity 
-
+Use the right tool for the job. Consider the following in the selection process and use the KISS principle 
+* Data structure
+* Latency
+* Throughput
+* Access patterns 
 
 * Loose coupling 
-A decoupled architecture is easier to manage than a monolithic application which is difficult to manage. A micro services based architecture where different components serve based on input will be sustainable in long run. 
+Ability to change each component in the architecture independently helps as technology changes. A decoupled architecture is easier to manage than a monolithic application which is difficult to manage. A micro services based architecture where different components serve based on input will be sustainable in long run. 
 
  
- 
-
-
-
 
 There are plethora of tools in the market place and each have different strengths. Best of breed or best of suite is a common debated strategy. 
 
