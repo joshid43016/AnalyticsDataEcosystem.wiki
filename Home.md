@@ -1,6 +1,10 @@
 # Welcome to the AnalyticsDataEcosystem wiki!
 
-In the modern analytics software stack, object store is the standard and we have multiple compute engines to process the data. Ability to streamline the data pipeline is important and we should lean towards reducing data movements. Illustration below shows how the data flows from data producers (transactional systems) to consumers for insights using analytics. 
+In the modern analytics software stack, object store is the standard and we have multiple compute engines to process the data. There is NO "one system fits all" and based on the requirement, solution could be different. Analytics system fall in these high level categories 
+* Batch/Interactive querying
+* Stream processing 
+* Machine learning 
+Ability to streamline the data pipeline is important and we should lean towards reducing data movements. Illustration below shows how the data flows from data producers (transactional systems) to consumers for insights using analytics. 
 
 ![](https://github.com/joshid43016/AnalyticsDataEcosystem/blob/main/DataPipeLine.jpg)
 
