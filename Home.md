@@ -4,6 +4,7 @@ In the modern analytics software stack, object store is the standard and we have
 * Batch/Interactive querying
 * Stream processing 
 * Machine learning 
+
 Ability to streamline the data pipeline is important and we should lean towards reducing data movements. Illustration below shows how the data flows from data producers (transactional systems) to consumers for insights using analytics. 
 
 ![](https://github.com/joshid43016/AnalyticsDataEcosystem/blob/main/DataPipeLine.jpg)
