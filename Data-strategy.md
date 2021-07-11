@@ -1,4 +1,4 @@
-# Data strategy 
+# Key components 
 1. Metadata strategy
 This covers ability to "find data" based on keywords. Inability to discover the data defeats the purpose of build Data Warehouse 
 
