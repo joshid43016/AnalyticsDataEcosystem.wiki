@@ -1,6 +1,6 @@
-# Differentiate analytics database platforms 
+# Differentiate analytics database platforms based on fit for pattern 
 
-While we cannot do a proper decision tree, we can create a recommendation engine based on workload characteristics. The decisioning process will have 
+While we cannot create a decision tree, we can provide recommendations based on workload characteristics. The decisioning process will have both ability to meet SLAs and best performance for cost -  
 
 1. Whether the processing is infrequent and doesn't have stringent SLAs 
    From cost perspective, serverless platforms are better for infrequent workload which doesn't have response time SLAs. Eg: AWS Athena/RedShift spectrum / Snowflake. Both AWS Athena, AWS Redshift and Google BigQuery charges are based on data scanned while Snowflake is based on compute credits for duration when cluster is us 
