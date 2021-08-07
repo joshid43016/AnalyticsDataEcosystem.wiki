@@ -30,3 +30,6 @@ There are many ways to look at concurrency. We could report this at user level o
 There are two aspects to network bandwidth - 1. throughput volume 2. number of requests per sec. 
 
 More often than not, a few sessions cannot saturate the whole network pipe which these days is large (2Gb - 10Gb), but it has been observed that chatty apps which send too many small requests could be impacted with data migration to cloud. Ground to cloud or Cloud to Ground patterns need to be tested before such projects are initiated. 
+
+## Throughput
+Operational system (OLTP applications) are optimized for shorter and many read and write transactions while Analytic applications are optimized for throughput and are more complex. Analytic databases are optimized for reads and support complex SQL operations like moving sum, cube and rollups, etc    
