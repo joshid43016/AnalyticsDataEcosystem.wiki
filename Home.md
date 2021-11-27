@@ -59,7 +59,7 @@ Cloud is the foundation for the next generation of analytics which enables manag
 
 ### Full scope of data platforms and characteristics
 
-![](data_management-data_repository_cheat_sheet_desktop.png) 
+![](https://github.com/joshid43016/AnalyticsDataEcosystem/blob/main/data_management-data_repository_cheat_sheet_desktop.png)
 
 
 There are plethora of tools in the market place and each have different strengths. Best of breed or best of suite is a common debated strategy. 
